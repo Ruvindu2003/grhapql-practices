@@ -8,7 +8,7 @@ type Product {
 type Query {
     SearchProduct(id:Int):[Product]
     getAllProduct :[Product]
-    deleteProduct(id:Int):[Product]
+    deleteProduct(id :Int):[Product]
 }
 
 type  Mutation{
